@@ -1,0 +1,12 @@
+numpy==1.26.4
+pandas
+scikit-learn
+torch==2.5.1
+fastapi
+uvicorn
+redis
+psycopg2-binary
+prometheus-client
+shap
+pydantic
+aiohttp
